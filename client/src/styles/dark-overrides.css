@@ -1,0 +1,319 @@
+﻿/* IssueDesk theme consistency overrides */
+
+/* Sprint Management: complete dark-theme surfaces */
+[data-theme="dark"] .sprint-card,
+[data-theme="dark"] .sprint-detail-header,
+[data-theme="dark"] .sprint-issues-panel,
+[data-theme="dark"] .sprint-form,
+[data-theme="dark"] .burndown-panel {
+  background: var(--surface) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .sprint-card-heading h3,
+[data-theme="dark"] .sprint-detail-header h2,
+[data-theme="dark"] .sprint-issues-panel h2,
+[data-theme="dark"] .sprint-form h2,
+[data-theme="dark"] .sprint-progress-heading {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .sprint-card p,
+[data-theme="dark"] .sprint-card small,
+[data-theme="dark"] .sprint-detail-header > p,
+[data-theme="dark"] .sprint-form label,
+[data-theme="dark"] .burndown-period,
+[data-theme="dark"] .burndown-metrics span,
+[data-theme="dark"] .burndown-heading p {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .sprint-status {
+  background: var(--surface-secondary) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .burndown-metrics article {
+  background: var(--surface-secondary) !important;
+}
+
+[data-theme="dark"] .burndown-metrics strong {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .burndown-warning {
+  background: #392f1b !important;
+  border-color: #80652d !important;
+  color: #f5d995 !important;
+}
+
+[data-theme="dark"] .sprint-progress-track {
+  background: var(--surface-secondary) !important;
+}
+
+
+[data-theme="dark"] body,
+[data-theme="dark"] .app-shell,
+[data-theme="dark"] .main-panel,
+[data-theme="dark"] .page-content {
+  background: var(--app-bg) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .sidebar,
+[data-theme="dark"] .topbar {
+  background: var(--surface) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .brand,
+[data-theme="dark"] .page-content h1,
+[data-theme="dark"] .page-content h2,
+[data-theme="dark"] .page-content h3,
+[data-theme="dark"] .page-heading h1 {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .nav-link {
+  color: var(--sidebar-text) !important;
+}
+
+[data-theme="dark"] .nav-link.active {
+  background: var(--sidebar-active-bg) !important;
+  color: var(--sidebar-active-text) !important;
+}
+
+[data-theme="dark"] .stat-card,
+[data-theme="dark"] .sprint-card,
+[data-theme="dark"] .sprint-detail,
+[data-theme="dark"] .sprint-issues-panel,
+[data-theme="dark"] .issue-table,
+[data-theme="dark"] .table-container,
+[data-theme="dark"] .notification-dropdown,
+[data-theme="dark"] .modal,
+[data-theme="dark"] .panel,
+[data-theme="dark"] .card {
+  background: var(--surface) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] table,
+[data-theme="dark"] thead,
+[data-theme="dark"] tbody,
+[data-theme="dark"] tr,
+[data-theme="dark"] th,
+[data-theme="dark"] td {
+  color: var(--text-primary);
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] thead,
+[data-theme="dark"] th {
+  background: var(--surface-secondary) !important;
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] select,
+[data-theme="dark"] textarea {
+  background: var(--input-bg) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] input::placeholder,
+[data-theme="dark"] textarea::placeholder {
+  color: var(--text-muted) !important;
+}
+
+[data-theme="dark"] .page-description,
+[data-theme="dark"] .eyebrow,
+[data-theme="dark"] .nav-heading,
+[data-theme="dark"] .version-label {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .theme-toggle,
+[data-theme="dark"] .notification-bell {
+  background: var(--surface-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .filter-bar button,
+[data-theme="dark"] .filter-bar select {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .filter-bar button:not(.primary-button) {
+  background: var(--surface-secondary);
+  border-color: var(--border-color);
+}
+
+
+/* Dashboard theme corrections */
+
+[data-theme="dark"] .stat-card {
+  background: var(--surface) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .stat-card strong {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .stat-card span,
+[data-theme="dark"] .stat-card small {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .chart-card {
+  background: var(--surface) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .chart-card h2,
+[data-theme="dark"] .chart-heading h2 {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .chart-card p,
+[data-theme="dark"] .chart-card span,
+[data-theme="dark"] .chart-heading span {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .chart-card .bar-track {
+  background: var(--surface-secondary) !important;
+}
+
+
+/* Correct selectors for existing dashboard components */
+
+[data-theme="dark"] .chart-card {
+  background: var(--surface) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .chart-heading h2,
+[data-theme="dark"] .chart-label strong {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .chart-heading span,
+[data-theme="dark"] .chart-label {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .chart-track {
+  background: var(--surface-secondary) !important;
+}
+
+[data-theme="dark"] .stat-card strong {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .stat-card span,
+[data-theme="dark"] .stat-card small {
+  color: var(--text-secondary) !important;
+}
+
+
+
+/* =========================================
+   DARK MODE — ISSUES TABLE & KANBAN FIX
+   ========================================= */
+
+[data-theme="dark"] .table-wrap {
+  background: var(--surface) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .table-wrap table {
+  background: var(--surface) !important;
+}
+
+[data-theme="dark"] .table-wrap thead th {
+  background: var(--surface-secondary) !important;
+  color: var(--text-secondary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .table-wrap tbody tr {
+  background: var(--surface) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .table-wrap tbody td {
+  background: transparent !important;
+  color: var(--text-secondary) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .table-wrap td strong {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .table-wrap tbody tr:hover {
+  background: var(--surface-secondary) !important;
+}
+
+[data-theme="dark"] .table-wrap tbody tr:hover td {
+  background: transparent !important;
+}
+
+[data-theme="dark"] .table-wrap .table-actions button {
+  color: var(--text-primary) !important;
+}
+
+
+/* Kanban board */
+
+[data-theme="dark"] .board-column {
+  background: var(--surface-secondary) !important;
+  border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .column-heading,
+[data-theme="dark"] .column-heading strong {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .column-heading span {
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] .board-card {
+  background: var(--surface) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+[data-theme="dark"] .board-card strong,
+[data-theme="dark"] .board-card h3 {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .board-card p,
+[data-theme="dark"] .board-card span {
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .board-card:hover {
+  border-color: var(--accent) !important;
+  transform: translateY(-2px);
+  transition: 160ms ease;
+}
+
+[data-theme="dark"] .board-card select {
+  background: var(--input-bg) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+

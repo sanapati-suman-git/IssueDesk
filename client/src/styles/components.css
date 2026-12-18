@@ -1,0 +1,60 @@
+﻿button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition: background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(105, 85, 219, .25);
+  outline-offset: 2px;
+}
+
+input,
+select,
+textarea {
+  color: var(--text-primary);
+  background: var(--input-bg);
+  border-color: var(--border-color);
+}
+
+.card,
+.panel,
+.stat-card {
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.primary-button {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #FFFFFF;
+  border-radius: var(--radius-md);
+}
+
+.primary-button:hover:not(:disabled) {
+  background: var(--brand-hover);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: .6;
+}
+
+a {
+  transition: color var(--transition-fast);
+}
+
+::selection {
+  color: #FFFFFF;
+  background: var(--brand);
+}

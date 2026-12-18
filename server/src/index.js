@@ -1,7 +1,3 @@
-import { app } from './app.js';
+import { runServer } from './server.js';
 
-const port = process.env.PORT || 3000;
-
-app.listen(port, () => {
-  console.log(`IssueDesk API listening on port ${port}`);
-});
+await runServer();

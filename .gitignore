@@ -5,3 +5,25 @@ coverage/
 .env.*
 !.env.example
 npm-debug.log*
+
+# IssueDesk local backups
+backups/
+redesign-backup-*/
+*.bak
+*.backup
+*.backup-*
+*.before-*
+*.diagnostic-backup
+
+# Local tooling and task files
+.code0/
+
+# Additional generated backup naming patterns
+*.dashboard-backup
+*.rbac-backup
+*.theme-backup
+*.ui-backup
+*.assignment-backup
+*.sprint-backup
+*.broken-backup
+*.syntax-backup

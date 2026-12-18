@@ -1,0 +1,198 @@
+﻿.burndown-panel {
+  margin: 22px 0;
+  padding: 22px;
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 16px;
+  background: var(--card-background, #fff);
+  min-width: 0;
+}
+
+.burndown-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.burndown-heading h3 {
+  margin: 5px 0;
+  font-size: 1.15rem;
+}
+
+.burndown-heading p {
+  margin: 0;
+}
+
+.burndown-period {
+  white-space: nowrap;
+  font-size: 0.8rem;
+  color: var(--muted-text, #64748b);
+}
+
+.burndown-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.burndown-metrics article {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--surface-background, #f8fafc);
+}
+
+.burndown-metrics span {
+  color: var(--muted-text, #64748b);
+  font-size: 0.78rem;
+}
+
+.burndown-metrics strong {
+  font-size: 1.45rem;
+  color: var(--text-color, #172033);
+}
+
+.burndown-warning {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #f3d28a;
+  border-radius: 10px;
+  background: #fff9e9;
+  color: #79530b;
+  font-size: 0.85rem;
+}
+
+.burndown-chart-wrap {
+  width: 100%;
+  overflow: hidden;
+}
+
+.burndown-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.burndown-gridline {
+  stroke: var(--border-color, #e5e7eb);
+  stroke-dasharray: 4 5;
+  stroke-width: 1;
+}
+
+.burndown-axis-label {
+  fill: var(--muted-text, #64748b);
+  font-size: 11px;
+}
+
+.burndown-ideal-line {
+  fill: none;
+  stroke: #94a3b8;
+  stroke-width: 3;
+  stroke-dasharray: 7 6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.burndown-actual-line {
+  fill: none;
+  stroke: #2563eb;
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.burndown-actual-point {
+  fill: #2563eb;
+  stroke: var(--card-background, #fff);
+  stroke-width: 2;
+}
+
+.burndown-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 12px;
+  color: var(--muted-text, #64748b);
+  font-size: 0.82rem;
+}
+
+.burndown-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.burndown-legend i {
+  display: inline-block;
+  width: 22px;
+  height: 3px;
+  border-radius: 3px;
+}
+
+.legend-actual {
+  background: #2563eb;
+}
+
+.legend-ideal {
+  background: #94a3b8;
+}
+
+.burndown-daily-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-color, #e5e7eb);
+  color: var(--muted-text, #64748b);
+  font-size: 0.82rem;
+}
+
+.burndown-daily-summary strong {
+  color: var(--text-color, #172033);
+}
+
+.burndown-empty {
+  padding: 30px 16px;
+  text-align: center;
+  border-radius: 12px;
+  background: var(--surface-background, #f8fafc);
+}
+
+.burndown-empty h4 {
+  margin: 0 0 8px;
+}
+
+.burndown-empty p {
+  max-width: 520px;
+  margin: auto;
+  color: var(--muted-text, #64748b);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  .burndown-panel {
+    padding: 16px;
+  }
+
+  .burndown-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .burndown-heading {
+    flex-direction: column;
+  }
+
+  .burndown-daily-summary {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

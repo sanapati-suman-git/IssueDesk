@@ -1,0 +1,75 @@
+﻿:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --app-bg: #F5F6FA;
+  --surface: #FFFFFF;
+  --surface-secondary: #F9F9FC;
+  --surface-hover: #F0EFFB;
+  --text-primary: #25243A;
+  --text-secondary: #77758B;
+  --text-muted: #A09EAF;
+  --border-color: #E9E8F0;
+  --sidebar-bg: #FFFFFF;
+  --sidebar-text: #656378;
+  --sidebar-active-bg: #EEEAFE;
+  --sidebar-active-text: #6955DB;
+  --input-bg: #FFFFFF;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --app-bg: #191923;
+  --surface: #232330;
+  --surface-secondary: #292938;
+  --surface-hover: #343247;
+  --text-primary: #F1F0F8;
+  --text-secondary: #B1AEC4;
+  --text-muted: #89869E;
+  --border-color: #393849;
+  --sidebar-bg: #20202D;
+  --sidebar-text: #B1AEC4;
+  --sidebar-active-bg: #393252;
+  --sidebar-active-text: #B7A8FF;
+  --input-bg: #292938;
+}
+
+html {
+  color-scheme: light;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--app-bg);
+  color: var(--text-primary);
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+/* Theme switcher */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 0 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.theme-toggle:hover {
+  background: var(--surface-hover);
+  color: var(--brand);
+  border-color: var(--brand);
+}
+
+.theme-toggle span:first-child {
+  font-size: 16px;
+}
+
