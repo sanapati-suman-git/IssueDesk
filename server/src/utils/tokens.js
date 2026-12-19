@@ -68,7 +68,7 @@ export function setSessionCookie(response, user) {
   response.cookie(COOKIE, createSessionToken(user), {
     httpOnly: true,
     secure: process.env.NODE_ENV === 'production',
-    sameSite: 'lax',
+    sameSite: process.env.NODE_ENV === 'production' ? 'none' : 'lax',
     path: '/',
     maxAge: SESSION_SECONDS * 1000
   });
@@ -78,7 +78,7 @@ export function clearSessionCookie(response) {
   response.clearCookie(COOKIE, {
     httpOnly: true,
     secure: process.env.NODE_ENV === 'production',
-    sameSite: 'lax',
+    sameSite: process.env.NODE_ENV === 'production' ? 'none' : 'lax',
     path: '/'
   });
 }
