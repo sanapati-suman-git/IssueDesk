@@ -64,7 +64,7 @@ Whether tracking a bug, assigning a development task, or monitoring sprint compl
 |---|---|
 | Workspace | `issuedesk-demo` |
 | Email | `admin@issuedesk.demo` |
-| Password | `YOUR_PUBLIC_DEMO_PASSWORD` |
+| Password | `DemoPass123!` |
 
 > **Security:** Replace the placeholder with credentials for a dedicated public demo account. Never publish your production administrator password, database credentials, tokens, or secrets. Prefer a restricted demo account with non-sensitive sample data.
 
