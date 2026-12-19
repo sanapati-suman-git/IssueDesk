@@ -320,130 +320,85 @@ IssueDesk follows a client-server architecture. The frontend communicates with t
 # 🔄 Core Application Workflows
 
 Rather than traditional flowcharts, the following diagrams show the main application journeys as visual stages.
+## 01 — Authentication Journey
 
-### 01 — Authentication Journey
+\<table width="100%">
+&#x20; \<tr>
+&#x20;   \<td align="center" bgcolor="#202D45" width="33%">
+&#x20;     \<h2>\<font color="#93BDFB">01\</font>\</h2>
+&#x20;     \<strong>\<font color="#FFFFFF">LOGIN\</font>\</strong>
+&#x20;     \<br/>\<br/>
+&#x20;     \<font color="#D5DFEF">Enter workspace, email and password.\</font>
+&#x20;   \</td>
+&#x20;   \<td align="center" bgcolor="#263650" width="33%">
+&#x20;     \<h2>\<font color="#93BDFB">02\</font>\</h2>
+&#x20;     \<strong>\<font color="#FFFFFF">VERIFY\</font>\</strong>
+&#x20;     \<br/>\<br/>
+&#x20;     \<font color="#D5DFEF">Validate credentials and workspace.\</font>
+&#x20;   \</td>
+&#x20;   \<td align="center" bgcolor="#173D35" width="34%">
+&#x20;     \<h2>\<font color="#7DE0B5">03\</font>\</h2>
+&#x20;     \<strong>\<font color="#FFFFFF">SESSION\</font>\</strong>
+&#x20;     \<br/>\<br/>
+&#x20;     \<font color="#D0F2E3">Generate token and set secure cookie.\</font>
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
 
-<table align="center" width="100%">
-<tr>
-<td align="center" bgcolor="#29243F" width="25%">
-  <h3><font color="#C7B4FF">01</font></h3>
-  <strong><font color="#FFFFFF">LOGIN</font></strong>
-  <br/><font color="#D8D1EB">Enter workspace, email and password</font>
-</td>
-<td align="center" width="5%">➜</td>
-<td align="center" bgcolor="#293651" width="25%">
-  <h3><font color="#91BFFF">02</font></h3>
-  <strong><font color="#FFFFFF">VERIFY</font></strong>
-  <br/><font color="#D4E1F7">Validate credentials and workspace</font>
-</td>
-<td align="center" width="5%">➜</td>
-<td align="center" bgcolor="#174438" width="25%">
-  <h3><font color="#83DDB7">03</font></h3>
-  <strong><font color="#FFFFFF">SESSION</font></strong>
-  <br/><font color="#D0F2E3">Generate token and set secure cookie</font>
-</td>
-</tr>
-</table>
+\<p align="center">\<font color="#7DE0B5">↓ \&nbsp; AUTHENTICATION SUCCESSFUL \&nbsp; ↓\</font>\</p>
 
-<p align="center"><strong>↓</strong></p>
+\<table width="100%">
+&#x20; \<tr>
+&#x20;   \<td align="center" bgcolor="#173D35">
+&#x20;     \<h3>\<font color="#7DE0B5">04 — AUTHENTICATED WORKSPACE\</font>\</h3>
+&#x20;     \<font color="#D0F2E3">Secure access to issues, sprints, team collaboration and analytics.\</font>
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
 
-<table align="center" width="100%">
-<tr>
-<td align="center" bgcolor="#233E35">
-  <h3><font color="#83DDB7">04 — AUTHENTICATED WORKSPACE</font></h3>
-  <font color="#D0F2E3">Access protected features, issues, sprints and analytics.</font>
-</td>
-</tr>
-</table>
-
-<details>
-<summary><strong>What happens when authentication fails?</strong></summary>
+\<details>
+\<summary>\<strong>Authentication failure handling\</strong>\</summary>
 
 Invalid credentials or workspace information result in an authentication error. The user can correct their details and try again.
 
-</details>
+\</details>
 
-### 02 — Issue Lifecycle
+---
 
-<table align="center" width="100%">
-<tr>
-<td align="center" bgcolor="#243C5A">
-  <h3><font color="#8CBFFF">01</font></h3>
-  <strong><font color="#FFFFFF">OPEN</font></strong>
-  <br/><font color="#D5E4F6">Create issue, description and priority</font>
-</td>
-<td align="center" width="4%">➜</td>
-<td align="center" bgcolor="#514020">
-  <h3><font color="#F6C56C">02</font></h3>
-  <strong><font color="#FFFFFF">IN PROGRESS</font></strong>
-  <br/><font color="#F5E6C7">Assign and work on the issue</font>
-</td>
-<td align="center" width="4%">➜</td>
-<td align="center" bgcolor="#403052">
-  <h3><font color="#C6A7FF">03</font></h3>
-  <strong><font color="#FFFFFF">REVIEW</font></strong>
-  <br/><font color="#E2D8F4">Review completed work</font>
-</td>
-</tr>
-</table>
+## 02 — Issue Lifecycle
 
-<p align="center">↓ Approved</p>
+\<table width="100%">   \<tr>     \<td align="center" bgcolor="#202D45" width="33%">       \<h2>\<font color="#93BDFB">01\</font>\</h2>       \<strong>\<font color="#FFFFFF">OPEN\</font>\</strong>       \<br/>\<br/>       \<font color="#D5DFEF">Create an issue with a description and priority.\</font>     \</td>     \<td align="center" bgcolor="#45371F" width="33%">       \<h2>\<font color="#F5C76E">02\</font>\</h2>       \<strong>\<font color="#FFFFFF">IN PROGRESS\</font>\</strong>       \<br/>\<br/>       \<font color="#F1E4C9">Assign the issue and begin working on it.\</font>     \</td>     \<td align="center" bgcolor="#35294B" width="34%">       \<h2>\<font color="#C5A5FF">03\</font>\</h2>       \<strong>\<font color="#FFFFFF">REVIEW\</font>\</strong>       \<br/>\<br/>       \<font color="#E4D9F4">Review the completed work.\</font>     \</td>   \</tr> \</table>
 
-<table align="center" width="100%">
-<tr>
-<td align="center" bgcolor="#174438" width="50%">
-  <h3><font color="#83DDB7">04 — RESOLVED</font></h3>
-  <font color="#D0F2E3">Work is completed.</font>
-</td>
-<td align="center" width="5%">➜</td>
-<td align="center" bgcolor="#34404C" width="45%">
-  <h3><font color="#C5D2DF">05 — CLOSED</font></h3>
-  <font color="#E0E7ED">Issue lifecycle completed.</font>
-</td>
-</tr>
-</table>
+\<p align="center">↓ \&nbsp; APPROVED \&nbsp; ↓\</p>
 
-<p align="center"><sub>If review is not approved, the issue returns to In Progress for further changes.</sub></p>
+\<table width="100%">   \<tr>     \<td align="center" bgcolor="#173D35" width="50%">       \<h2>\<font color="#7DE0B5">04\</font>\</h2>       \<strong>\<font color="#FFFFFF">RESOLVED\</font>\</strong>       \<br/>\<br/>       \<font color="#D0F2E3">The requested work is completed.\</font>     \</td>     \<td align="center" bgcolor="#303B49" width="50%">       \<h2>\<font color="#C4D1DF">05\</font>\</h2>       \<strong>\<font color="#FFFFFF">CLOSED\</font>\</strong>       \<br/>\<br/>       \<font color="#DCE5EE">The issue lifecycle is complete.\</font>     \</td>   \</tr> \</table>
 
-### 03 — Sprint Management Journey
+\<p align="center">\<sub>↩ If review is not approved, the issue returns to \<strong>In Progress\</strong> for further changes.\</sub>\</p>
 
-<table align="center" width="100%">
-<tr>
-<td align="center" bgcolor="#29243F">
-  <h3><font color="#C7B4FF">01</font></h3>
-  <strong><font color="#FFFFFF">PLAN</font></strong>
-  <br/><font color="#D8D1EB">Create sprint and define details</font>
-</td>
-<td align="center" width="4%">➜</td>
-<td align="center" bgcolor="#293651">
-  <h3><font color="#91BFFF">02</font></h3>
-  <strong><font color="#FFFFFF">ORGANIZE</font></strong>
-  <br/><font color="#D4E1F7">Add issues and estimate work</font>
-</td>
-<td align="center" width="4%">➜</td>
-<td align="center" bgcolor="#514020">
-  <h3><font color="#F6C56C">03</font></h3>
-  <strong><font color="#FFFFFF">EXECUTE</font></strong>
-  <br/><font color="#F5E6C7">Start sprint and track progress</font>
-</td>
-</tr>
-</table>
+---
 
-<p align="center">↓ Continuous progress tracking</p>
+## 03 — Sprint Management Journey
 
-<table align="center" width="100%">
-<tr>
-<td align="center" bgcolor="#174438" width="50%">
-  <h3><font color="#83DDB7">04 — ANALYZE</font></h3>
-  <font color="#D0F2E3">Monitor completed work and burndown analytics.</font>
-</td>
-<td align="center" width="5%">➜</td>
-<td align="center" bgcolor="#34404C" width="45%">
-  <h3><font color="#C5D2DF">05 — COMPLETE</font></h3>
-  <font color="#E0E7ED">Review sprint completion.</font>
-</td>
-</tr>
-</table>
+\<table width="100%">   \<tr>     \<td align="center" bgcolor="#29243F" width="33%">       \<h2>\<font color="#C7B4FF">01\</font>\</h2>       \<strong>\<font color="#FFFFFF">PLAN\</font>\</strong>       \<br/>\<br/>       \<font color="#DED5F1">Create a sprint and define its details.\</font>     \</td>     \<td align="center" bgcolor="#202D45" width="33%">       \<h2>\<font color="#93BDFB">02\</font>\</h2>       \<strong>\<font color="#FFFFFF">ORGANIZE\</font>\</strong>       \<br/>\<br/>       \<font color="#D5DFEF">Add issues and estimate the workload.\</font>     \</td>     \<td align="center" bgcolor="#45371F" width="34%">       \<h2>\<font color="#F5C76E">03\</font>\</h2>       \<strong>\<font color="#FFFFFF">EXECUTE\</font>\</strong>       \<br/>\<br/>       \<font color="#F1E4C9">Start the sprint and track progress.\</font>     \</td>   \</tr> \</table>
+
+\<p align="center">↓ \&nbsp; CONTINUOUS PROGRESS TRACKING \&nbsp; ↓\</p>
+
+\<table width="100%">
+&#x20; \<tr>
+&#x20;   \<td align="center" bgcolor="#173D35" width="50%">
+&#x20;     \<h2>\<font color="#7DE0B5">04\</font>\</h2>
+&#x20;     \<strong>\<font color="#FFFFFF">ANALYZE\</font>\</strong>
+&#x20;     \<br/>\<br/>
+&#x20;     \<font color="#D0F2E3">Monitor completed work, sprint progress and burndown analytics.\</font>
+&#x20;   \</td>
+&#x20;   \<td align="center" bgcolor="#303B49" width="50%">
+&#x20;     \<h2>\<font color="#C4D1DF">05\</font>\</h2>
+&#x20;     \<strong>\<font color="#FFFFFF">COMPLETE\</font>\</strong>
+&#x20;     \<br/>\<br/>
+&#x20;     \<font color="#DCE5EE">Review sprint outcomes and completion.\</font>
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
 
 ---
 
