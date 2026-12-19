@@ -320,86 +320,59 @@ IssueDesk follows a client-server architecture. The frontend communicates with t
 # 🔄 Core Application Workflows
 
 Rather than traditional flowcharts, the following diagrams show the main application journeys as visual stages.
-## 01 — Authentication Journey
+## 🔄 Core Application Workflows
 
-\<table width="100%">
-&#x20; \<tr>
-&#x20;   \<td align="center" bgcolor="#202D45" width="33%">
-&#x20;     \<h2>\<font color="#93BDFB">01\</font>\</h2>
-&#x20;     \<strong>\<font color="#FFFFFF">LOGIN\</font>\</strong>
-&#x20;     \<br/>\<br/>
-&#x20;     \<font color="#D5DFEF">Enter workspace, email and password.\</font>
-&#x20;   \</td>
-&#x20;   \<td align="center" bgcolor="#263650" width="33%">
-&#x20;     \<h2>\<font color="#93BDFB">02\</font>\</h2>
-&#x20;     \<strong>\<font color="#FFFFFF">VERIFY\</font>\</strong>
-&#x20;     \<br/>\<br/>
-&#x20;     \<font color="#D5DFEF">Validate credentials and workspace.\</font>
-&#x20;   \</td>
-&#x20;   \<td align="center" bgcolor="#173D35" width="34%">
-&#x20;     \<h2>\<font color="#7DE0B5">03\</font>\</h2>
-&#x20;     \<strong>\<font color="#FFFFFF">SESSION\</font>\</strong>
-&#x20;     \<br/>\<br/>
-&#x20;     \<font color="#D0F2E3">Generate token and set secure cookie.\</font>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+The following workflows illustrate how users interact with IssueDesk, from authentication and issue tracking to sprint execution.
 
-\<p align="center">\<font color="#7DE0B5">↓ \&nbsp; AUTHENTICATION SUCCESSFUL \&nbsp; ↓\</font>\</p>
+### 01 — Authentication Journey
 
-\<table width="100%">
-&#x20; \<tr>
-&#x20;   \<td align="center" bgcolor="#173D35">
-&#x20;     \<h3>\<font color="#7DE0B5">04 — AUTHENTICATED WORKSPACE\</font>\</h3>
-&#x20;     \<font color="#D0F2E3">Secure access to issues, sprints, team collaboration and analytics.\</font>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+| Step | Stage | Description |
+|:---:|---|---|
+| 🔵 **01** | **LOGIN** | Enter workspace, email and password. |
+| 🔵 **02** | **VERIFY** | Validate credentials and workspace. |
+| 🟢 **03** | **SESSION** | Generate token and establish a secure session cookie. |
+| 🟢 **04** | **AUTHENTICATED WORKSPACE** | Access issues, sprints, team collaboration and analytics. |
 
-\<details>
-\<summary>\<strong>Authentication failure handling\</strong>\</summary>
+<details>
+<summary><strong>What happens when authentication fails?</strong></summary>
 
 Invalid credentials or workspace information result in an authentication error. The user can correct their details and try again.
 
-\</details>
+</details>
 
 ---
 
-## 02 — Issue Lifecycle
+### 02 — Issue Lifecycle
 
-\<table width="100%">   \<tr>     \<td align="center" bgcolor="#202D45" width="33%">       \<h2>\<font color="#93BDFB">01\</font>\</h2>       \<strong>\<font color="#FFFFFF">OPEN\</font>\</strong>       \<br/>\<br/>       \<font color="#D5DFEF">Create an issue with a description and priority.\</font>     \</td>     \<td align="center" bgcolor="#45371F" width="33%">       \<h2>\<font color="#F5C76E">02\</font>\</h2>       \<strong>\<font color="#FFFFFF">IN PROGRESS\</font>\</strong>       \<br/>\<br/>       \<font color="#F1E4C9">Assign the issue and begin working on it.\</font>     \</td>     \<td align="center" bgcolor="#35294B" width="34%">       \<h2>\<font color="#C5A5FF">03\</font>\</h2>       \<strong>\<font color="#FFFFFF">REVIEW\</font>\</strong>       \<br/>\<br/>       \<font color="#E4D9F4">Review the completed work.\</font>     \</td>   \</tr> \</table>
+| Step | Status | Description |
+|:---:|---|---|
+| 🔵 **01** | **OPEN** | Create an issue with a description and priority. |
+| 🟡 **02** | **IN PROGRESS** | Assign the issue and begin working on it. |
+| 🟣 **03** | **REVIEW** | Review the completed work. |
+| 🟢 **04** | **RESOLVED** | The requested work is completed. |
+| ⚫ **05** | **CLOSED** | The issue lifecycle is complete. |
 
-\<p align="center">↓ \&nbsp; APPROVED \&nbsp; ↓\</p>
+**Workflow transitions:**
 
-\<table width="100%">   \<tr>     \<td align="center" bgcolor="#173D35" width="50%">       \<h2>\<font color="#7DE0B5">04\</font>\</h2>       \<strong>\<font color="#FFFFFF">RESOLVED\</font>\</strong>       \<br/>\<br/>       \<font color="#D0F2E3">The requested work is completed.\</font>     \</td>     \<td align="center" bgcolor="#303B49" width="50%">       \<h2>\<font color="#C4D1DF">05\</font>\</h2>       \<strong>\<font color="#FFFFFF">CLOSED\</font>\</strong>       \<br/>\<br/>       \<font color="#DCE5EE">The issue lifecycle is complete.\</font>     \</td>   \</tr> \</table>
+`OPEN` → `IN PROGRESS` → `REVIEW` → `RESOLVED` → `CLOSED`
 
-\<p align="center">\<sub>↩ If review is not approved, the issue returns to \<strong>In Progress\</strong> for further changes.\</sub>\</p>
+> If review is not approved, the issue returns to **IN PROGRESS** for further changes.
 
 ---
 
-## 03 — Sprint Management Journey
+### 03 — Sprint Management Journey
 
-\<table width="100%">   \<tr>     \<td align="center" bgcolor="#29243F" width="33%">       \<h2>\<font color="#C7B4FF">01\</font>\</h2>       \<strong>\<font color="#FFFFFF">PLAN\</font>\</strong>       \<br/>\<br/>       \<font color="#DED5F1">Create a sprint and define its details.\</font>     \</td>     \<td align="center" bgcolor="#202D45" width="33%">       \<h2>\<font color="#93BDFB">02\</font>\</h2>       \<strong>\<font color="#FFFFFF">ORGANIZE\</font>\</strong>       \<br/>\<br/>       \<font color="#D5DFEF">Add issues and estimate the workload.\</font>     \</td>     \<td align="center" bgcolor="#45371F" width="34%">       \<h2>\<font color="#F5C76E">03\</font>\</h2>       \<strong>\<font color="#FFFFFF">EXECUTE\</font>\</strong>       \<br/>\<br/>       \<font color="#F1E4C9">Start the sprint and track progress.\</font>     \</td>   \</tr> \</table>
+| Step | Stage | Description |
+|:---:|---|---|
+| 🟣 **01** | **PLAN** | Create a sprint and define its details. |
+| 🔵 **02** | **ORGANIZE** | Add issues and estimate the workload. |
+| 🟡 **03** | **EXECUTE** | Start the sprint and track progress. |
+| 🟢 **04** | **ANALYZE** | Monitor completed work, sprint progress and burndown analytics. |
+| ⚫ **05** | **COMPLETE** | Review sprint outcomes and completion. |
 
-\<p align="center">↓ \&nbsp; CONTINUOUS PROGRESS TRACKING \&nbsp; ↓\</p>
+**Sprint workflow:**
 
-\<table width="100%">
-&#x20; \<tr>
-&#x20;   \<td align="center" bgcolor="#173D35" width="50%">
-&#x20;     \<h2>\<font color="#7DE0B5">04\</font>\</h2>
-&#x20;     \<strong>\<font color="#FFFFFF">ANALYZE\</font>\</strong>
-&#x20;     \<br/>\<br/>
-&#x20;     \<font color="#D0F2E3">Monitor completed work, sprint progress and burndown analytics.\</font>
-&#x20;   \</td>
-&#x20;   \<td align="center" bgcolor="#303B49" width="50%">
-&#x20;     \<h2>\<font color="#C4D1DF">05\</font>\</h2>
-&#x20;     \<strong>\<font color="#FFFFFF">COMPLETE\</font>\</strong>
-&#x20;     \<br/>\<br/>
-&#x20;     \<font color="#DCE5EE">Review sprint outcomes and completion.\</font>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
-
+`PLAN` → `ORGANIZE` → `EXECUTE` → `ANALYZE` → `COMPLETE`
 ---
 
 ## 📁 Project Structure
