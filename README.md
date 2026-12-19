@@ -320,8 +320,6 @@ IssueDesk follows a client-server architecture. The frontend communicates with t
 # 🔄 Core Application Workflows
 
 Rather than traditional flowcharts, the following diagrams show the main application journeys as visual stages.
-## 🔄 Core Application Workflows
-
 The following workflows illustrate how users interact with IssueDesk, from authentication and issue tracking to sprint execution.
 
 ### 01 — Authentication Journey
