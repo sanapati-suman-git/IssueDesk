@@ -231,51 +231,7 @@ Create issues with descriptions, priority, story points, assignees, and due date
 IssueDesk follows a client-server architecture. The frontend communicates with the Express API, which processes requests and interacts with MongoDB through Mongoose.
 
 ### System Architecture
-
-<table align="center" width="100%">
-<tr>
-<td align="center" bgcolor="#25233A" colspan="3">
-  <h3><font color="#FFFFFF">CLIENT APPLICATION</font></h3>
-  <font color="#D4CCF5">React 18 · Vite · React Router</font>
-</td>
-</tr>
-<tr>
-<td align="center" colspan="3">
-  <strong>↓ HTTP / JSON Requests · Credentialed Sessions ↓</strong>
-</td>
-</tr>
-<tr>
-<td align="center" bgcolor="#293651" colspan="3">
-  <h3><font color="#FFFFFF">BACKEND API</font></h3>
-  <font color="#D4E1F7">Node.js · Express 5</font>
-</td>
-</tr>
-<tr>
-<td align="center" bgcolor="#364761">
-  <strong><font color="#FFFFFF">Authentication</font></strong>
-  <br/><font color="#D4E1F7">Sessions & permissions</font>
-</td>
-<td align="center" bgcolor="#364761">
-  <strong><font color="#FFFFFF">Validation</font></strong>
-  <br/><font color="#D4E1F7">Zod schemas</font>
-</td>
-<td align="center" bgcolor="#364761">
-  <strong><font color="#FFFFFF">Controllers</font></strong>
-  <br/><font color="#D4E1F7">Business logic</font>
-</td>
-</tr>
-<tr>
-<td align="center" colspan="3">
-  <strong>↓ Mongoose Models ↓</strong>
-</td>
-</tr>
-<tr>
-<td align="center" bgcolor="#174438" colspan="3">
-  <h3><font color="#FFFFFF">MONGODB ATLAS</font></h3>
-  <font color="#D0F2E3">Persistent Application Data</font>
-</td>
-</tr>
-</table>
+\<table align="center" width="100%">   \<tr>     \<td align="center" bgcolor="#172554" colspan="3">       \<h2>\<font color="#FFFFFF">PRESENTATION LAYER\</font>\</h2>       \<font color="#BFDBFE">React 18\&nbsp; · \&nbsp;Vite\&nbsp; · \&nbsp;React Router\</font>     \</td>   \</tr>   \<tr>     \<td align="center" colspan="3">       \<strong>↓ \&nbsp; REST API \&nbsp; · \&nbsp; JSON \&nbsp; · \&nbsp; Secure Session Cookies \&nbsp; ↓\</strong>     \</td>   \</tr>   \<tr>     \<td align="center" bgcolor="#1E3A5F" colspan="3">       \<h2>\<font color="#FFFFFF">APPLICATION LAYER\</font>\</h2>       \<font color="#BFDBFE">Node.js\&nbsp; · \&nbsp;Express 5\</font>     \</td>   \</tr>   \<tr>     \<td align="center" bgcolor="#334B6B">       \<strong>\<font color="#FFFFFF">AUTHENTICATION \&amp; ACCESS\</font>\</strong>       \<br/>\<font color="#DBEAFE">Sessions · Roles · Permissions\</font>     \</td>     \<td align="center" bgcolor="#334B6B">       \<strong>\<font color="#FFFFFF">INPUT VALIDATION\</font>\</strong>       \<br/>\<font color="#DBEAFE">Zod Schemas\</font>     \</td>     \<td align="center" bgcolor="#334B6B">       \<strong>\<font color="#FFFFFF">BUSINESS LOGIC\</font>\</strong>       \<br/>\<font color="#DBEAFE">Controllers · Services\</font>     \</td>   \</tr>   \<tr>     \<td align="center" colspan="3">       \<strong>↓ \&nbsp; Mongoose ODM \&nbsp; · \&nbsp; Data Models \&nbsp; ↓\</strong>     \</td>   \</tr>   \<tr>     \<td align="center" bgcolor="#14532D" colspan="3">       \<h2>\<font color="#FFFFFF">DATA LAYER\</font>\</h2>       \<font color="#BBF7D0">MongoDB Atlas\&nbsp; · \&nbsp;Persistent Application Storage\</font>     \</td>   \</tr> \</table>
 
 ### Deployment Infrastructure
 
