@@ -372,7 +372,139 @@ Invalid credentials or workspace information result in an authentication error. 
 
 `PLAN` → `ORGANIZE` → `EXECUTE` → `ANALYZE` → `COMPLETE`
 ---
+## AI Tool Usage — Code0
 
+### 1. Introduction
+
+Code0 was used as an AI-assisted development tool during the design and development of IssueDesk. It helped convert the project requirements into a structured implementation plan and supported the development process through architecture planning, project scaffolding, technical reviews, debugging and testing.
+
+The objective was not simply to generate code using AI, but to use AI assistance to understand requirements, organize development activities, evaluate implementation decisions and improve the overall development workflow.
+
+### 2. Requirements Provided to Code0
+
+The initial project requirements were to develop a MERN-based Issue Tracking System that enables teams to organize and manage their work efficiently.
+
+The following functional requirements were defined:
+
+| Requirement | Expected Functionality |
+|---|---|
+| Issue Creation | Create and maintain issues with titles, descriptions and relevant details. |
+| Priority Management | Assign priorities to issues to identify important tasks. |
+| Status Tracking | Track issues through different workflow stages. |
+| Deadline Management | Set and monitor issue due dates. |
+| Issue Assignment | Assign issues to appropriate team members. |
+| Dashboard & Statistics | Display issue summaries and project progress. |
+| Sprint Management | Organize issues into sprints and monitor sprint progress. |
+| Collaboration | Support comments, notifications and activity tracking. |
+| Workspace Management | Organize users and issues within workspaces. |
+| Authentication | Provide secure login and controlled access to application features. |
+
+### 3. What Code0 Provided
+
+Code0 helped translate these requirements into a development roadmap and technical implementation structure.
+
+| Area | What Code0 Provided |
+|---|---|
+| Requirement Breakdown | Organized the application requirements into individual functional modules. |
+| Architecture Planning | Proposed a structured MERN application architecture separating frontend, backend and database responsibilities. |
+| Development Roadmap | Divided the implementation into eight phases with defined development tasks. |
+| Project Scaffolding | Assisted with the initial project structure and configuration. |
+| Backend Planning | Helped organize API development, database foundations and authentication responsibilities. |
+| Frontend Planning | Provided implementation guidance for the dashboard, issue management and Kanban interface. |
+| Testing Guidance | Helped identify verification tasks and review test execution results. |
+| Technical Auditing | Guided checks for Tailwind configuration, React Router navigation, Express health endpoints and package scripts. |
+| Debugging Support | Helped investigate configuration issues, dependency warnings and implementation problems. |
+| Deployment Guidance | Supported production configuration reviews and frontend-backend integration troubleshooting. |
+
+### 4. Specific Tasks Performed Using Code0
+
+The following are examples of how Code0 was used during actual development:
+
+**Task 1 — Development Planning**
+
+- Defined a phased implementation strategy for the 72-hour MERN application challenge.
+- Organized the work into project initialization, backend foundation, authentication, issue management, dashboard, collaboration, testing and deployment.
+- Helped establish a development sequence rather than implementing features randomly.
+
+**Task 2 — Architecture and Project Scaffolding**
+
+- Reviewed the proposed frontend and backend structure.
+- Organized the application into separate client and server modules.
+- Established the initial project configuration and development scripts.
+
+**Task 3 — Frontend and Backend Foundation Audit**
+
+- Reviewed React Router navigation and the application shell.
+- Checked the Tailwind CSS configuration.
+- Verified the Express health endpoint.
+- Inspected package scripts and project structure.
+
+**Task 4 — Dependency and Testing Review**
+
+- Reviewed npm installation and dependency warnings.
+- Examined the reported security vulnerabilities.
+- Verified frontend and backend test execution and the frontend production build.
+
+**Task 5 — Deployment and Production Troubleshooting**
+
+- Used AI assistance to investigate production configuration issues.
+- Reviewed frontend-backend connectivity and environment configuration.
+- Helped troubleshoot cross-site authentication cookie behavior during deployment.
+
+### 5. Code0 Development Roadmap
+
+Code0 helped organize the project into the following eight implementation phases:
+
+| Phase | Development Activity |
+|---|---|
+| Phase 1 | Project Initialization |
+| Phase 2 | Database and Backend Foundation |
+| Phase 3 | Authentication and Workspace Tenancy |
+| Phase 4 | Core Issue Management |
+| Phase 5 | Dashboard and Kanban Frontend |
+| Phase 6 | Collaboration and Advanced Features |
+| Phase 7 | Testing and Debugging |
+| Phase 8 | Documentation and Deployment |
+
+### 6. How AI Assistance Matched the Project Requirements
+
+| Project Requirement | Contribution of AI Assistance |
+|---|---|
+| Issue Management | Helped break down issue creation, assignment, priority and status functionality into implementation tasks. |
+| Dashboard and Statistics | Helped plan dashboard structure and frontend implementation. |
+| Sprint Management | Helped organize sprint-related functionality and development tasks. |
+| Authentication | Helped plan authentication, workspace access and session handling. |
+| Collaboration | Helped identify the components required for comments, notifications and activity tracking. |
+| Application Architecture | Helped establish the separation between React frontend, Express backend and MongoDB database. |
+| Quality Assurance | Helped organize testing, configuration audits and debugging. |
+| Deployment | Helped review production configuration and troubleshoot deployment issues. |
+
+### 7. Development Workflow with Code0
+
+The AI-assisted development process followed an iterative approach:
+
+1. **Requirement Analysis:** Understand the application requirements and expected functionality.
+2. **Planning:** Convert requirements into modules, phases and smaller implementation tasks.
+3. **Architecture:** Establish the application structure and technology responsibilities.
+4. **Implementation:** Develop the frontend, backend and database functionality.
+5. **AI-Assisted Review:** Use Code0 to review configurations, implementation progress and potential issues.
+6. **Testing:** Execute tests, inspect results and resolve identified problems.
+7. **Deployment:** Configure production services and verify the deployed application.
+
+### 8. Outcome and Learning
+
+Using Code0 helped structure the development process, reduce uncertainty during implementation and approach a large application as a sequence of manageable engineering tasks.
+
+It provided value through:
+- Faster requirement decomposition and development planning.
+- Clearer application architecture and module organization.
+- Structured implementation and verification checklists.
+- Assistance with technical investigation and debugging.
+- Better understanding of AI-assisted software development workflows.
+
+Code0 acted as a development assistant, while implementation decisions, code validation, testing and final application verification remained part of the development process.
+
+**Key Takeaway:** The project demonstrated how AI development tools can support the software engineering lifecycle, from requirement analysis and architecture planning to debugging, testing and deployment.
 ## 📁 Project Structure
 
 ```text
