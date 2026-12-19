@@ -680,9 +680,8 @@ Contributions and suggestions are welcome.
 ---
 
 <p align="center">
-  <strong>IssueDesk</strong>
-  <br/>
-  Organize work. Track progress. Deliver together.
+  <h1>IssueDesk</h1>
+  <strong>Organize work. Track progress. Deliver together.</strong>
   <br/><br/>
-  <a href="https://issue-desk-ten.vercel.app/">Explore the Live Application →</a>
+  <a href="https://issue-desk-ten.vercel.app/"><strong>Explore the Live Application →</strong></a>
 </p>
