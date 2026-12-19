@@ -677,11 +677,6 @@ Contributions and suggestions are welcome.
 5. Submit a pull request with a clear description.
 
 ---
-
-## 📄 License
-
-Add an appropriate open-source license before distributing this project publicly.
-
 ---
 
 <p align="center">
